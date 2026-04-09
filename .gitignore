@@ -14,4 +14,5 @@ zenoh-keyexpr-wasm/pkg/**
 **/target
 **/node_modules
 **/dist
+**/dist-web
 **/coverage_profile

@@ -6,20 +6,24 @@
   "description": "Zenoh: The Zero Overhead Pub/Sub/Query Protocol",
   "exports": {
     ".": {
+      "browser": "./dist-web/index.js",
       "import": "./dist/index.js",
       "types": "./dist/index.d.ts"
     },
     "./ext": {
+      "browser": "./dist-web/index.js",
       "import": "./dist/ext/index.js",
       "types": "./dist/ext/index.d.ts"
     }
   },
   "main": "dist/index.js",
+  "browser": "dist-web/index.js",
   "types": "dist/index.d.ts",
   "files": [
     "package.json",
     "README.md",
     "dist",
+    "dist-web",
     "LICENSE"
   ],
   "dependencies": {
@@ -34,6 +38,7 @@
   "devDependencies": {
     "@types/node": "24.0.10",
     "@types/uuid": "^10.0.0",
+    "esbuild": "^0.25.0",
     "typedoc": "0.28.7",
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.32.1"
